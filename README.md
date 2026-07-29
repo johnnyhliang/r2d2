@@ -3,10 +3,9 @@
 
 A RISC-V core is a loop. It holds 32 general-purpose registers (`x0`–`x31`,
 each 32 bits) and a program counter `pc`. Register `x0` is hardwired to zero —
-writes to it are discarded. Each step: **fetch** the 32-bit word at `pc`,
-**decode** it into an operation + operands, **execute** it (updating registers
-and/or memory), and advance `pc` (by 4, unless a branch/jump changed it)
-That's the whole machine.
+writes to it are discarded. Each step: fetch the 32-bit word at `pc`,
+decode it into an operation + operands, exec it (updating registers
+and/or memory), and advance pc (by 4, unless a branch/jump changed it)
 
 ## Instruction formats & immediates
 

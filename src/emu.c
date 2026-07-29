@@ -1,11 +1,7 @@
 /*
  * r2d2 — a small RV32IM emulator  (an astromech for your instructions)
  *
- *          Beep boop. This little droid fetches, decodes, and executes
- *          RISC-V words all day and never complains. Mostly.
- *
- * A teaching emulator: read it top to bottom to see how a RISC-V core fetches,
- * decodes, and executes instructions. One file, machine mode only, flat RAM.
+ * decodes, and executes instructions. One file machine mode only flat RAM
  *
  * Layout of this file:
  *   1. CPU + memory state
@@ -306,8 +302,8 @@ static void banner(void) {
         "        .-\"\"\"\"-.\n"
         "       /  .--.  \\      r2d2 :: RV32IM astromech\n"
         "      |  |    |  |     ---------------------------\n"
-        "      |  | () |  |     unit online. beep boop.\n"
-        "       \\  '--'  /      thrusters (M-extension) nominal.\n"
+        "      |  | () |  |     beep boop.\n"
+        "       \\  '--'  /      thrusters nominal.\n"
         "        '-....-'       awaiting instruction stream...\n"
         "         |__|\n"
         "        /____\\\n\n", stderr);
